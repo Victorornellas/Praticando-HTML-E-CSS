@@ -1,4 +1,4 @@
-:root{
+:root {
     --background-default: #F5F4F0;
     --border-primary: #D9D9D9;
 
@@ -13,13 +13,13 @@
     --accent-purple: #591B98;
 
     --font-family: "Open Sans", sans-serif;
-    --text-hone: 700 36px var(--font-family);
-    --text-hthree: 700 28px var(--font-family);
-    --text-headline: 700 16px var(--font-family);
-    --text-paragraph: 400 16px var(--font-family);
+    --text-hone: 36px var(--font-family);
+    --text-hthree: 28px var(--font-family);
+    --text-h: 16px var(--font-family);
+    --text-paragraph: 16px var(--font-family);
 }
 
-body{
+body {
     text-align: center;
     justify-content: center;
     box-sizing: border-box;
@@ -27,11 +27,73 @@ body{
     padding: 88px 80px;
 }
 
-main{
+main {
     border: solid black;
 }
 
-.container{
+.container {
     border: solid blue;
+
+}
+
+h1, h3 {
+    display: flex;
+    justify-content: flex-start;
+    font-weight: 700;
     
+}
+
+ul, li { 
+    display: flex;
+    justify-content: left;
+}
+
+h3 {
+    font-family: var(--text-h);
+    color: var(--text-headline);
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-family: var(--text-hone);
+    color: var(--text-primary);
+}
+
+p {
+    font-family: var(--text-paragraph);
+    color: var(--text-secondary);
+}
+
+#color-1 {
+    color: var(--accent-blue);
+}
+
+#color-2 {
+    color: var(--accent-purple);
+}
+
+#color-3 {
+    color: var(--accent-pink);
+}
+
+#color-4 {
+    color: var(--accent-orange);
+}
+
+#color-1, #color-2, #color-3, #color-4 {
+    font-family: var(--text-h);
+    font-weight: 700;
+}
+
+img {
+    margin-bottom: 20px;
+}
+img:nth-child(1){
+    margin-bottom: 24px;
+}
+
+p {
+    font-family: var(--text-paragraph);
+    color: var(--text-secondary);
+
 }
