@@ -19,9 +19,166 @@
     --accent-purple: #591B98;
 
     --font-family: "Open Sans", sans-serif;
-    --text-hone: 36px var(--font-family);
-    --text-hthree: 28px var(--font-family);
-    --text-h: 16px var(--font-family);
-    --text-paragraph: 16px var(--font-family);
+    --text-hone: 36px ;
+    --text-hthree: 28px ;
+    --text-h: 16px;
+    --text-paragraph: 16px ;
+}
+
+body {
+    background-color: var(--background-default);
+    
+    font-family: var(--font-family);
+    
+    
+}
+
+/* Container */
+#container {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+/* border: 1px solid red; */
+padding: 0px;
+
+
+
+
+width: 1120px;
+height: 3024px;
+
+margin: 0 auto;
+gap: 40px;
+
+
+}
+
+img {
+    width: 1120px;
+    height: 350px;
+
+    border-radius: 28px;
+    padding-bottom: 20px;
+}
+
+main img {
+    width: 1120px;
+    height: 660px;
+
+    border-radius: 28px;
+}
+
+#begin { 
+    padding-top: 64px;
+    padding-bottom: 64px;
+
+}
+
+h1{
+    color: var(--text-primary)
+}
+
+main h1{
+    font-size: 36px;
+    font-weight: bold;
+}
+
+#begin h1{
+    font-size: 32px;
+    font-weight: bold;
+}
+
+#city h1{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+h2 {
+    color: var(--text-headline);
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: bold;
+    padding-top: 30px;
+}
+
+p {
+display: flex;
+text-align: flex-start;
+justify-content: center;
+
+font-size: var(--text-h);
+color: var(--text-secondary);
+}
+
+li{
+    display: flex;
+    
+}
+
+.historia {
+    color: var(--accent-blue);
+    font-weight: bold;
+
+}
+
+.casais {
+    color: var(--accent-purple);
+    font-weight: bold;
+}
+
+.familias{
+    color: var(--accent-pink);
+    font-weight: bold;
+}
+
+.orcamento {
+    color: var(--accent-orange);
+    font-weight: bold;
+}
+
+
+main p {
+    display: flex;
+    text-align: center;
+    font-size: 16px;
+    
+}
+
+/* divisor */
+
+#divisor {
+width: 1120px;
+height: 0px;
+
+border: 1px solid #D9D9D9;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+}
+
+#finally {
+display: flex;
+text-align: center;
+}
+
+footer {
+display: flex;
+align-items: center;
+margin: auto;
+padding-top: 60px;
+padding-bottom: 32px;
+}
+
+.bottom {
+    padding-bottom: 48px;
 }
 
